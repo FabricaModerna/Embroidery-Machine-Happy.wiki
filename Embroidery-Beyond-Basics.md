@@ -1,0 +1,5 @@
+### BLENDING TECHNIQUES
+
+- [Embroidery experience: Blending Part 1 Introduction](https://web.archive.org/save/https://forum.embroideres.com/blogs/entry/72-embroidery-experience-blending-part-1-introduction/)
+- [Embroidery experience: Blending Part 2 Advanced Blending Techniques](https://web.archive.org/web/20180220015552/https://forum.embroideres.com/blogs/entry/73-embroidery-experience-blending-part-2-advanced-blending-techniques/)
+- [Embroidery experience: Blending Part 3 Blending Applications](https://web.archive.org/save/https://forum.embroideres.com/blogs/entry/74-embroidery-experience-blending-part-3-blending-applications/)
