@@ -11,10 +11,13 @@
 - [Glossary @ amefird](http://www.amefird.com/technical-tools/thread-education/glossary/embroidery-terms-glossary/)
 
 ### THREAD TYPES
+- TODO
 
 ### THREAD TENSION
+- TODO
 
-### THE HOOPS
+### THE HOOP
+- TODO
 
 ### STABILIZERS
 - [Call it Stabilizer not Backing!](https://www.mrxstitch.com/stabilizer-backing-importance/)
