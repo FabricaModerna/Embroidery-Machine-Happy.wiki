@@ -1,1 +1,1 @@
-Welcome to the Happy-Bordadeira wiki!
+https://github.com/FabricaModerna/Happy-Bordadeira/wiki/Embroidery-101
