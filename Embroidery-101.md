@@ -10,6 +10,13 @@
 - [Glossary @ 123Digitizing](http://www.123digitizing.com/embroidery-digitizing-glossary.php)
 - [Glossary @ amefird](http://www.amefird.com/technical-tools/thread-education/glossary/embroidery-terms-glossary/)
 
+### THREAD TYPES
+
+### THREAD TENSION
+
+### THE HOOPS
+
+### STABILIZERS
 
 ### BLOGS TO FOLLOW
 - [Ghost In The Embroidery Machine](https://www.mrxstitch.com/category/machine-embroidery/ghost-in-the-embroidery-machine/)
