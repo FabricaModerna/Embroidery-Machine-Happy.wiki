@@ -1,0 +1,12 @@
+### EMBROIDERY BASICS
+
+- [What does one need to learn to Digitize Embroidery Designs Proficiently?](https://www.mrxstitch.com/proficient-digitizing/)
+- [Beginning Machine Embroidery Digitizing – 3 Truths to Save your Sanity](https://www.mrxstitch.com/3-digitizing-truths/)
+
+### LEARN THE LINGO
+- [Machine Embroidery: Learn the Lingo: (MAKE)](https://makezine.com/2016/12/21/lingo-lingo-machine-embroidery/)
+- [Glossary @ 123Digitizing](http://www.123digitizing.com/embroidery-digitizing-glossary.php)
+- [Glossary @ amefird](http://www.amefird.com/technical-tools/thread-education/glossary/embroidery-terms-glossary/)
+
+### BLOGS TO FOLLOW
+[Ghost In The Embroidery Machine](https://www.mrxstitch.com/category/machine-embroidery/ghost-in-the-embroidery-machine/)
