@@ -17,6 +17,11 @@
 ### THE HOOPS
 
 ### STABILIZERS
+- [Call it Stabilizer not Backing!](https://www.mrxstitch.com/stabilizer-backing-importance/)
+
+### TROUBLESHOOTING
+- [Why Can’t I Make My Embroidery Machine Work? – 3 Ways to Stop Struggling and Start Stitching](https://www.mrxstitch.com/3-ways-to-machine-stitching/)
+- [How do I keep the fabric from puckering?](https://www.mrxstitch.com/puckering/)
 
 ### BLOGS TO FOLLOW
 - [Ghost In The Embroidery Machine](https://www.mrxstitch.com/category/machine-embroidery/ghost-in-the-embroidery-machine/)
