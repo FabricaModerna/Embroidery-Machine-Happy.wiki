@@ -1,6 +1,9 @@
 ### EMBROIDERY BASICS
 
 - [What does one need to learn to Digitize Embroidery Designs Proficiently?](https://www.mrxstitch.com/proficient-digitizing/)
+- [Stitch Types in Machine Embroidery and Digitizing: The Only Stitch](https://www.mrxstitch.com/the-only-stitch/)
+- [Extended Stitch Types in Machine Embroidery – Bean Stitch and Motif Stitching](https://www.mrxstitch.com/bean-stitch/)
+- [Underlay – What Lies Beneath . . . Machine Embroidery](https://www.mrxstitch.com/underlay/)
 - [Beginning Machine Embroidery Digitizing – 3 Truths to Save your Sanity](https://www.mrxstitch.com/3-digitizing-truths/)
 
 ### LEARN THE LINGO
@@ -8,5 +11,6 @@
 - [Glossary @ 123Digitizing](http://www.123digitizing.com/embroidery-digitizing-glossary.php)
 - [Glossary @ amefird](http://www.amefird.com/technical-tools/thread-education/glossary/embroidery-terms-glossary/)
 
+
 ### BLOGS TO FOLLOW
-[Ghost In The Embroidery Machine](https://www.mrxstitch.com/category/machine-embroidery/ghost-in-the-embroidery-machine/)
+- [Ghost In The Embroidery Machine](https://www.mrxstitch.com/category/machine-embroidery/ghost-in-the-embroidery-machine/)
