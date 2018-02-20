@@ -1,3 +1,6 @@
+### ABOUT STITCHES
+- [Extended Stitch Types in Machine Embroidery – Bean Stitch and Motif Stitching](https://www.mrxstitch.com/bean-stitch/)
+
 ### BLENDING TECHNIQUES
 
 - [Embroidery experience: Blending Part 1 Introduction](https://web.archive.org/save/https://forum.embroideres.com/blogs/entry/72-embroidery-experience-blending-part-1-introduction/)
