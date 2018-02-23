@@ -14,7 +14,9 @@
 - TODO
 
 ### THREAD TENSION
-- TODO
+- [Bobbin Tension](https://www.echidnasewing.com.au/article/maintenance/bobbin-tension-the-mystery-unraveled/)
+
+![Bobin tension must be between 25g and 50g](https://old.echidnaclub.com.au/images/content/page/Bobbin-Tension-Diagram.jpg)
 
 ### THE HOOP
 - TODO
