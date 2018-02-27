@@ -8,7 +8,7 @@
 - [Embroidery experience: Blending Part 3 Blending Applications](https://web.archive.org/save/https://forum.embroideres.com/blogs/entry/74-embroidery-experience-blending-part-3-blending-applications/)
 
 ### FREEHAND MACHINE EMBROIDERY
-(https://www.textileartist.org/yumiko-reynolds-interview-freehand-machine-embroidery/)
+https://www.textileartist.org/yumiko-reynolds-interview-freehand-machine-embroidery/
 
 ### HAND EMBROIDERY
-(http://www.dmc-ap.com/Education/Technique-Overviews/Embroidery/Embroidery-Stitch-Guide.aspx)
+http://www.dmc-ap.com/Education/Technique-Overviews/Embroidery/Embroidery-Stitch-Guide.aspx
