@@ -9,3 +9,6 @@
 
 ### FREEHAND MACHINE EMBROIDERY
 (https://www.textileartist.org/yumiko-reynolds-interview-freehand-machine-embroidery/)
+
+### HAND EMBROIDERY
+(http://www.dmc-ap.com/Education/Technique-Overviews/Embroidery/Embroidery-Stitch-Guide.aspx)
