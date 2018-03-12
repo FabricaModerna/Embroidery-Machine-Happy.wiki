@@ -7,6 +7,9 @@
 - [Embroidery experience: Blending Part 2 Advanced Blending Techniques](https://web.archive.org/web/20180220015552/https://forum.embroideres.com/blogs/entry/73-embroidery-experience-blending-part-2-advanced-blending-techniques/)
 - [Embroidery experience: Blending Part 3 Blending Applications](https://web.archive.org/save/https://forum.embroideres.com/blogs/entry/74-embroidery-experience-blending-part-3-blending-applications/)
 
+### 3D PUFF EMBROIDERY
+[Tips For 3D Puff Embroidery](https://www.absolutedigitizing.com/best-practices-tips-3d-puff-embroidery/)
+
 ### FREEHAND MACHINE EMBROIDERY
 https://www.textileartist.org/yumiko-reynolds-interview-freehand-machine-embroidery/
 
