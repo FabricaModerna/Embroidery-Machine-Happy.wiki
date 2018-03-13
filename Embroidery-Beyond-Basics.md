@@ -11,6 +11,9 @@
 - [Tips For 3D Puff Embroidery](https://www.absolutedigitizing.com/best-practices-tips-3d-puff-embroidery/)
 - [3D Puff Embroidery Tutorial - Youtube](https://www.youtube.com/watch?v=0c5j6KRuYjw)
 
+### APPLIQUE EMBROIDERY
+- [Applique Tutorial - Youtube](https://www.youtube.com/watch?v=CTsEFhxTFfY)
+
 ### FREEHAND MACHINE EMBROIDERY
 - https://www.textileartist.org/yumiko-reynolds-interview-freehand-machine-embroidery/
 
