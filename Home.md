@@ -1,9 +1,9 @@
 Welcome to the Happy-Bordadeira @Fabrica Moderna wiki!
 
 - [Git](../)
-- [Embroidery Techniques - 101](/Embroidery-101)
-- [Embroidery Techniques - Beyond Basics](/Embroidery-Beyond-Basics)
-- [Troubleshooting](/Troubleshooting)
+- [Embroidery Techniques - 101](./Embroidery-101)
+- [Embroidery Techniques - Beyond Basics](./Embroidery-Beyond-Basics)
+- [Troubleshooting](./Troubleshooting)
 
 ---
 
