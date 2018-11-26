@@ -4,6 +4,7 @@ Welcome to the Happy-Bordadeira @Fabrica Moderna wiki!
 - [Embroidery Techniques - 101](./Embroidery-101)
 - [Embroidery Techniques - Beyond Basics](./Embroidery-Beyond-Basics)
 - [Troubleshooting](./Troubleshooting)
+- [DIY Thread tension meter](../Embroidery-Machine-Happy/issues/3)
 
 ---
 
